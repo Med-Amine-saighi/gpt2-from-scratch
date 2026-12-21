@@ -34,11 +34,22 @@ uv sync
 uv run python train_gpt2.py
 ```
 
-It trains on `input.txt` (Tiny Shakespeare). I'm using an RTX 4080 Laptop GPU with 12 GB, so batch sizes are small.
+It trains on `data/input.txt` (Tiny Shakespeare). I'm using an RTX 4080 Laptop GPU with 12 GB, so batch sizes are small.
 
-## Notes
+## Project layout
 
-I keep my notes in `notes_to_remember.md` and my progress in `PROGRESS.md`.
+```
+.
+├── train_gpt2.py      # model, data loader, training loop
+├── data/input.txt     # Tiny Shakespeare
+├── notebooks/         # scratch experiments
+├── docs/PROGRESS.md   # progress log
+└── pyproject.toml     # dependencies (uv)
+```
+
+## Progress
+
+My progress log is in `docs/PROGRESS.md`.
 
 ## Credit
 

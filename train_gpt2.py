@@ -172,7 +172,7 @@ class DataLoaderLite:
         self.T = T
 
         # at init load tokens from disk and store them in memory
-        with open('./input.txt', 'r') as f:
+        with open('data/input.txt', 'r') as f:
             text = f.read()
         enc = tiktoken.get_encoding('gpt2')
         tokens = enc.encode(text)
