@@ -13,9 +13,11 @@ This repo is a work in progress. I push after every study session, so the commit
 | Loading Hugging Face GPT-2 weights for architecture validation | Done |
 | Data loader (tiktoken BPE, Tiny Shakespeare) and training loop (AdamW) | Done |
 | Top-k autoregressive sampling | Done |
-| Weight tying (`wte` / `lm_head`) and GPT-2 weight initialization | In progress |
-| Mixed precision (bf16), `torch.compile`, gradient accumulation | Planned |
-| LR schedule, weight decay, gradient clipping | Planned |
+| Weight tying (`wte` / `lm_head`) and GPT-2 weight initialization | Done |
+| Mixed precision (TF32, bf16 autocast) and throughput benchmarking | Done |
+| `torch.compile`, gradient accumulation | Done |
+| Gradient clipping, cosine LR schedule with warmup | Done |
+| AdamW weight decay parameter groups | Planned |
 | Validation loss and HellaSwag evaluation | Planned |
 
 ## Planned extensions
@@ -43,13 +45,8 @@ It trains on `data/input.txt` (Tiny Shakespeare). I'm using an RTX 4080 Laptop G
 ├── train_gpt2.py      # model, data loader, training loop
 ├── data/input.txt     # Tiny Shakespeare
 ├── notebooks/         # scratch experiments
-├── docs/PROGRESS.md   # progress log
 └── pyproject.toml     # dependencies (uv)
 ```
-
-## Progress
-
-My progress log is in `docs/PROGRESS.md`.
 
 ## Credit
 
